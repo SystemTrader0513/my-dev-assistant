@@ -1,0 +1,358 @@
+[
+  {
+    "id": "P1",
+    "name": "上下文分诊",
+    "core": true,
+    "source": "perception/a-context-triage",
+    "reference": "knowledge/patterns/perception.md",
+    "source_sha256": {
+      "pattern.py": "cf0d31016c0173b424c15eeda33bdbc26319785b77148dc7bb9a6606aacdff3e",
+      "test_pattern.py": "b8367f5566444186eb8956477b4a12c5690e331be936d58e0194423889e9c3e3",
+      "README.zh-CN.md": "f086dae1a64f8037be1d66beec7ddf3510f50730c506be74b8733f9af80ff2df"
+    }
+  },
+  {
+    "id": "P2",
+    "name": "语义压缩",
+    "core": true,
+    "source": "perception/b-semantic-compaction",
+    "reference": "knowledge/patterns/perception.md",
+    "source_sha256": {
+      "pattern.py": "2cf70bc50705d2416051445222729dde8b8f291421e1785d16333cd950f4911e",
+      "test_pattern.py": "07b688af217cebd30febb9d99c3bce4e3c292ae2be3d4a0a6615cce0ee83a243",
+      "README.zh-CN.md": "bec525e6d4a2cc55260d257b8c5fcf5a848a65942b12d4dc7ba23de372895a1e"
+    }
+  },
+  {
+    "id": "P3",
+    "name": "渐进发现",
+    "core": true,
+    "source": "perception/c-progressive-discovery",
+    "reference": "knowledge/patterns/perception.md",
+    "source_sha256": {
+      "pattern.py": "89077c048ce5e20b39bd395a8b5d49faad2201dcfafe565aa36f1e9a99cea50c",
+      "test_pattern.py": "339b7ea82ceec6139a6ad3c6c51d64cadf1abfc11c23b49ce62b25e71bd9fd49",
+      "README.zh-CN.md": "dcc51b411cfea25678a17e8fbd23c1dedda3dc4535aa93bae7d35b5a6a2987ae"
+    }
+  },
+  {
+    "id": "P4",
+    "name": "多模态融合",
+    "core": true,
+    "source": "perception/d-multimodal-fusion",
+    "reference": "knowledge/patterns/perception.md",
+    "source_sha256": {
+      "pattern.py": "8150bddc303c0f9a5b387c1bbd52c87895960f7b3562b561b48cc0fb5b6ebc79",
+      "test_pattern.py": "b9528a7094bc71cb977a5b21d04d45e23e43173acc4bb2114e5f3395b7419d93",
+      "README.zh-CN.md": "912dc8d607a457acdf0898a00a4fabf8c28b17a3ddbf9b684ac79e890ca2357e"
+    }
+  },
+  {
+    "id": "M1",
+    "name": "分层保留",
+    "core": true,
+    "source": "memory/a-hierarchical-retention",
+    "reference": "knowledge/patterns/memory.md",
+    "source_sha256": {
+      "pattern.py": "684c868273eb4d422cd89053ad60320a7bb0b5b5bb58ee7952f63f0fabe61914",
+      "test_pattern.py": "5ef0f24dfa60efd8c9cb32c933e983f9feeff518de11f4c29c8c3fbb8b883cd1",
+      "README.zh-CN.md": "e7e0f43dfc11efb723d2d14fd3b3f1ea5cd96195388261d93f4fe2383edab0b2"
+    }
+  },
+  {
+    "id": "M2",
+    "name": "检索增强生成",
+    "core": true,
+    "source": "memory/b-rag",
+    "reference": "knowledge/patterns/memory.md",
+    "source_sha256": {
+      "pattern.py": "5768b09db88ba78132eb917a52814c45ec260528bf10289559a7ea8fb3caeceb",
+      "test_pattern.py": "383f83ed2a4f1c8b611d70ef643c81cf4c136d3164f37dd692f7ed26eb0efc3e",
+      "README.zh-CN.md": "458682b27b2b51bc8ca0729bca16d97185c577d8f4fc68beb64e1d63637ff28f"
+    }
+  },
+  {
+    "id": "M3",
+    "name": "进度追踪",
+    "core": true,
+    "source": "memory/c-progress-tracking",
+    "reference": "knowledge/patterns/memory.md",
+    "source_sha256": {
+      "pattern.py": "66ad243ee0dce6a368a16e226ca244b127e7272d1fb3b12cacd51ac4435c3f59",
+      "test_pattern.py": "9abadbc4d0ca1df36da1382cb1054bc7cdc2017d56464b97e5394413514673c0",
+      "README.zh-CN.md": "94302f78a34c2fc6eccf8c4e36aa6f19acaca46c329c3194e6a7f103f37beb74"
+    }
+  },
+  {
+    "id": "M4",
+    "name": "失败日记",
+    "core": true,
+    "source": "memory/d-failure-journals",
+    "reference": "knowledge/patterns/memory.md",
+    "source_sha256": {
+      "pattern.py": "67172611bb4d756be6d8ee6998bc01fd9b4cfdfd24f970cdb0c1de40aae8bebc",
+      "test_pattern.py": "a38e8806ac02eb45bbb5a11cbe53f9a20b49e7cb419f7766b6bfb087069a745f",
+      "README.zh-CN.md": "1fe182a68ac565434e5a3d1e0f398c89ea921585b45c624c36a19c6efbb834c6"
+    }
+  },
+  {
+    "id": "R1",
+    "name": "思维链与推理生命周期",
+    "core": true,
+    "source": "reasoning/a-chain-of-thought",
+    "reference": "knowledge/patterns/reasoning.md",
+    "source_sha256": {
+      "pattern.py": "ee5147082357a5992da217d1cc65a39a22d80d200af3f2e050263dcd3dcb8fd8",
+      "test_pattern.py": "682355371b862476e88b9d94e15acc31fc44fb84833790b61a931e1a3add65a3",
+      "README.zh-CN.md": "fe23cad4f9291ebcfc12519fefb687dc4a0edeeb198697776718ec3f0bd104aa"
+    }
+  },
+  {
+    "id": "R2",
+    "name": "复杂度路由",
+    "core": true,
+    "source": "reasoning/b-complexity-routing",
+    "reference": "knowledge/patterns/reasoning.md",
+    "source_sha256": {
+      "pattern.py": "d7aab0be5102bd72fad3d8c098ea38f2131d1059c8830e779a98a81b5770880b",
+      "test_pattern.py": "da5e774a18347a0123313414811c14ea42359e165fed60f0799ac23058e9864d",
+      "README.zh-CN.md": "7376f43a75fe5884ed4bcb9102f8cb85a8a1b2011cd5b3183271657fd99e00dd"
+    }
+  },
+  {
+    "id": "R3",
+    "name": "并行探索",
+    "core": true,
+    "source": "reasoning/c-parallel-exploration",
+    "reference": "knowledge/patterns/reasoning.md",
+    "source_sha256": {
+      "pattern.py": "6731785b737d0787eaefc3da90766c91b9eedcbc927df69a745caa48477112cd",
+      "test_pattern.py": "c5959c18fa976e176561980deb41e057efbc845394322f48adff22d5bd8f491d",
+      "README.zh-CN.md": "9fa5a347f7a535ec76ec60985f5934943b7593f461bc44f66f69f77cb0c035cc"
+    }
+  },
+  {
+    "id": "R4",
+    "name": "迭代假设验证",
+    "core": true,
+    "source": "reasoning/d-iterative-hypothesis",
+    "reference": "knowledge/patterns/reasoning.md",
+    "source_sha256": {
+      "pattern.py": "44c9e9b69f637da6c3301535c2d3a39bf2e2f6f5308ec0fc27ac5e324a5123a8",
+      "test_pattern.py": "838fadb74bf0dbd409831768a8ea50833bd3e862f0b18905ad02a0319d555718",
+      "README.zh-CN.md": "0fe343f8263fd3f1fbe4034e7b82e574050e44d2aa648e25f54d72cdee6938c0"
+    }
+  },
+  {
+    "id": "A1",
+    "name": "工具调度",
+    "core": true,
+    "source": "action/a-tool-dispatch",
+    "reference": "knowledge/patterns/action.md",
+    "source_sha256": {
+      "pattern.py": "40aad7649c0c54c186d93ba77b0c908496eee55ca7bf44272e160b1dbafe9793",
+      "test_pattern.py": "4077084b84fa38c2b36afbb307e298c4479877d61e099a06e16bd4f58e0e3569",
+      "README.zh-CN.md": "a3e36caa2b4be144ebdf266f207e7c6fa790aba92a003ab13656166a07abb12a"
+    }
+  },
+  {
+    "id": "A2",
+    "name": "规划执行",
+    "core": true,
+    "source": "action/b-plan-and-execute",
+    "reference": "knowledge/patterns/action.md",
+    "source_sha256": {
+      "pattern.py": "815a5928c8f931b379467951ea06cc87e5585827968852cb189c9ea249ccb695",
+      "test_pattern.py": "d9fa3754136785e66ae345bf0cf6d26bec487adc510f8d1c82911ba34800e400",
+      "README.zh-CN.md": "e28f33340fb351999634cb35c3d1c79df37a6b124006776662b0e9d829709b63"
+    }
+  },
+  {
+    "id": "A3",
+    "name": "提示链",
+    "core": true,
+    "source": "action/c-prompt-chaining",
+    "reference": "knowledge/patterns/action.md",
+    "source_sha256": {
+      "pattern.py": "2fe64f9226713f7c821929130096fddc14b160aea8b11c0fb2ab71d818a047da",
+      "test_pattern.py": "6d342ac0883c8c602266ed2d098dcbff67db194f210d9feb02c6612d74a5e2ca",
+      "README.zh-CN.md": "f6d109a8694200e96982ec730b2ff3f871630e617e67f1becb2baf167fce3fd5"
+    }
+  },
+  {
+    "id": "A4",
+    "name": "护栏三明治",
+    "core": true,
+    "source": "action/d-guardrail-sandwich",
+    "reference": "knowledge/patterns/action.md",
+    "source_sha256": {
+      "pattern.py": "1c94b4bfcc640192f55dcfd3de7e16a24c30f49582f376e04fca38722d12b7ad",
+      "test_pattern.py": "9d95afdfaa86d646f8a4b0dc6eea48e7ecc08c3704817894be7a3cd3fc7e261a",
+      "README.zh-CN.md": "62af7c990b77e3801d00d4f1938bdbb95c8c774b1e417b8cafcad4c33f55a0ee"
+    }
+  },
+  {
+    "id": "F1",
+    "name": "生成评审",
+    "core": true,
+    "source": "reflection/a-generator-critic",
+    "reference": "knowledge/patterns/reflection.md",
+    "source_sha256": {
+      "pattern.py": "cabde8bd95f9b3d476ee56581a43ece7ce8baa28c4b6f8654ad5ae7bd6512466",
+      "test_pattern.py": "d2e355dc5e7e71981c5e3282ea992cac2cb44147f1d04cc83c76aafe88e58ea4",
+      "README.zh-CN.md": "15c44910148706cd0523326f7f1114b1b8322a453b0badb142d9804731077564"
+    }
+  },
+  {
+    "id": "F2",
+    "name": "技能包",
+    "core": true,
+    "source": "reflection/b-skill-package",
+    "reference": "knowledge/patterns/reflection.md",
+    "source_sha256": {
+      "pattern.py": "8122996bf5c76ae763349c165f399c2500555a2135dfec90b8d6c7609cb90e13",
+      "test_pattern.py": "0ec681d068ce3781b9e6d68b9da8f7b0b7b240eca077f0f69d559372bd746d55",
+      "README.zh-CN.md": "680f9c86dc4210a0dc7944e3b3e0f3f2465d0b1b90b0ecb4864e16bc2be0c596"
+    }
+  },
+  {
+    "id": "F3",
+    "name": "经验回放",
+    "core": true,
+    "source": "reflection/c-experience-replay",
+    "reference": "knowledge/patterns/reflection.md",
+    "source_sha256": {
+      "pattern.py": "2ab00a2cf272a03327dcbc87604808cfbe17ed3599fe6397996626c26fc7d680",
+      "test_pattern.py": "be67962d522392bb96332a35fd0286abbb2e6cc6bf3ce23552c2b01f693347e5",
+      "README.zh-CN.md": "d0c8a829b553bec135c4f978689ab165cc88502ad30beb3143ba8ea48daf38fd"
+    }
+  },
+  {
+    "id": "F4",
+    "name": "自愈循环",
+    "core": true,
+    "source": "reflection/d-self-heal-loop",
+    "reference": "knowledge/patterns/reflection.md",
+    "source_sha256": {
+      "pattern.py": "95d7c9d673ef0084c98f8b3b3fb00ad25df40cb8499e67786b0bc0df956cbb9f",
+      "test_pattern.py": "b956fcf3d15e7bd2052a787f7db70ee294e0185389ba4cc0eaff8d994194cad3",
+      "README.zh-CN.md": "39d140b71d822ccbbc34d2c1bed008e387c9b786e25791902bc7141ee040d893"
+    }
+  },
+  {
+    "id": "C1",
+    "name": "层级委派",
+    "core": true,
+    "source": "collaboration/a-hierarchical-delegation",
+    "reference": "knowledge/patterns/collaboration.md",
+    "source_sha256": {
+      "pattern.py": "47fc1ee5ed39a83ac42b8a2a2c4408678477594fb2b31862830390a33434781b",
+      "test_pattern.py": "60282aee26085a226d57ef762580ccd511bb01d176a02b89015e3ba291ddcdc8",
+      "README.zh-CN.md": "4c448fbc77cc737473785cfd01156bef237513da9cf14158e827960e43feaaf1"
+    }
+  },
+  {
+    "id": "C2",
+    "name": "扇出聚合",
+    "core": true,
+    "source": "collaboration/b-fan-out-gather",
+    "reference": "knowledge/patterns/collaboration.md",
+    "source_sha256": {
+      "pattern.py": "0f7be38eabff408956d8a237c157ead711659cdf83694a3ba6f63066b5a472ca",
+      "test_pattern.py": "08c8a81796d6ec41ed95b65c56de99046e01345f3142053829f7d7a83c735480",
+      "README.zh-CN.md": "73fcd95acacc83ea5b462c42c00e37b5a8f99226ed3634f682b905c19a108617"
+    }
+  },
+  {
+    "id": "C3",
+    "name": "对抗评审",
+    "core": true,
+    "source": "collaboration/c-adversarial-review",
+    "reference": "knowledge/patterns/collaboration.md",
+    "source_sha256": {
+      "pattern.py": "b3dddd781de28b5e842e637621cffd309576d6bfa02537e5a89a50ed87b65764",
+      "test_pattern.py": "d009168caa7ad8d436ab4d6e5e9242bedcbeb132ddfb38fb6fac65c9ae60c1c6",
+      "README.zh-CN.md": "05c9364e2ca4ae41c7862836d353ba499cc6440ec6b0f0d341d5f01c53940031"
+    }
+  },
+  {
+    "id": "C4",
+    "name": "交接链",
+    "core": true,
+    "source": "collaboration/d-handoff-chain",
+    "reference": "knowledge/patterns/collaboration.md",
+    "source_sha256": {
+      "pattern.py": "7b7fa27c7aaa99b542839c4c8546b5c7e7f9c3c4a9a16ab85a40bd55f0b5fe03",
+      "test_pattern.py": "4665f91a4a7b4106ba846f24cb7742dfb7b13a4cd85f4684fa19429cc75ae608",
+      "README.zh-CN.md": "4cb84cc122bb2da42f01e8a00d1b4047f14bba56247aafd7a0fea612dfa5be94"
+    }
+  },
+  {
+    "id": "G1",
+    "name": "审批门",
+    "core": true,
+    "source": "governance/a-approval-gate",
+    "reference": "knowledge/patterns/governance.md",
+    "source_sha256": {
+      "pattern.py": "5e4e2d760d5e0d76aaff35a6a1c264cb209a990e5d681c9af6f28a80c360b280",
+      "test_pattern.py": "40964725dec291131f47232feb2d36c949daf7492b867031649f22de00f459c5",
+      "README.zh-CN.md": "3eb422e88d9a9b7a769d8d41c5df41ed58b774f3b57bafcc37b34892d4fd7481"
+    }
+  },
+  {
+    "id": "G2",
+    "name": "影响范围控制",
+    "core": true,
+    "source": "governance/b-blast-radius",
+    "reference": "knowledge/patterns/governance.md",
+    "source_sha256": {
+      "pattern.py": "6d3c461a7e41381ed010d05d860a81ea46c71ecb785670bf13286d1486cd5103",
+      "test_pattern.py": "d487bc75981116de29a68e43c492d80aa4bbcdb8002a5c75dd636b29429162ac",
+      "README.zh-CN.md": "8a4d92b933a4c2e3f21ca325a639467485a7100e02c2d6f69d44d66726c07bed"
+    }
+  },
+  {
+    "id": "G3",
+    "name": "渐进承诺",
+    "core": true,
+    "source": "governance/c-progressive-commitment",
+    "reference": "knowledge/patterns/governance.md",
+    "source_sha256": {
+      "pattern.py": "6f14d5eff4b0b75b98d508762579cc942907ec9a10afcd78f96eb16602178927",
+      "test_pattern.py": "c0843ae17586cdbfdc9a33774e62b38539c928ca79fb4345e802725fd8b1cb1d",
+      "README.zh-CN.md": "13448fb6d0bad97e228efa88b8bde7c6f01574d369ce17c794060c4d05d26988"
+    }
+  },
+  {
+    "id": "X1",
+    "name": "可观测性",
+    "core": false,
+    "source": "governance/d-observability-harness",
+    "reference": "knowledge/patterns/governance.md",
+    "source_sha256": {
+      "pattern.py": "647b4b886273d56197356f83b6aeec24bfee7fa05eca5c232f9018583ed53bb1",
+      "test_pattern.py": "f8d57c6327561d77f344354688436b593b24f147be4210260c06cb24f69ce69a",
+      "README.zh-CN.md": "ea82c0e4d037b04f8bad380be8f0a64382f46903110bed28c63d3af1ed6eb52d"
+    }
+  },
+  {
+    "id": "X2",
+    "name": "评测与验证",
+    "core": false,
+    "source": "docs/publications/zh/patterns/x2-evals-and-testing.md",
+    "reference": "knowledge/patterns/governance.md",
+    "source_sha256": {
+      "x2-evals-and-testing.md": "1636a13a1e001af2b5f0d36aabcfbccf022ecefe3a97d63548678bc4dc56a9f7"
+    }
+  },
+  {
+    "id": "X3",
+    "name": "安全与身份",
+    "core": false,
+    "source": "docs/publications/zh/patterns/x3-security-and-identity.md",
+    "reference": "knowledge/patterns/governance.md",
+    "source_sha256": {
+      "x3-security-and-identity.md": "50a24223e769a57a6ed0e13812b52699eca1bbf4f93b41d94231258d64477de9"
+    }
+  }
+]

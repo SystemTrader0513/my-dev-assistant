@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "task_id": "example-task",
+  "mode": "iterate",
+  "phase": "DISCOVER",
+  "revision": 1,
+  "target": "",
+  "acceptance": [],
+  "open_issues": [],
+  "next_step": "Inspect repository and complete brief",
+  "snapshot": {},
+  "baseline": {},
+  "evidence": []
+}
